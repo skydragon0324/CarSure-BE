@@ -114,7 +114,7 @@
 
 ```bash
 # Clone the repo
-git clone https://github.com/developer-shourav/CarSure-Backend.git
+git clone https://github.com/skydragon0324/CarSure-BE.git
 cd CarSure-Backend
 
 # Install dependencies
@@ -140,7 +140,7 @@ npm run start:dev
 
 ```bash
 # Clone the repo
-git clone https://github.com/developer-shourav/CarSure-Frontend.git
+git clone https://github.com/skydragon0324/CarSure-FE.git
 cd CarSure-Frontend
 
 # Install dependencies
@@ -160,12 +160,6 @@ npm run dev
     <img width='350px' src="https://i.ibb.co.com/0RjxFvKS/watch-video-button-01.png" />
 </a>
 
----
-
-## 📂 Repositories
-
-- **Frontend GitHub Repo:** [github.com/developer-shourav/CarSure-Frontend](https://github.com/developer-shourav/CarSure-Frontend)
-- **Backend GitHub Repo:** [github.com/developer-shourav/CarSure-Backend](https://github.com/developer-shourav/CarSure-Backend)
 
 ---
 
@@ -174,9 +168,3 @@ npm run dev
 Special thanks to mentors, instructors, and the web dev community of Programming Hero for support.
 
 ---
-
-## 📧 Contact
-
-**Developer:** Shourav Rajbongshi  
-**Email:** [developer.shourav1@gmail.com]  
-**LinkedIn:** [linkedin.com/in/developer-shourav](https://linkedin.com/in/developer-shourav)
